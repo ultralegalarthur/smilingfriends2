@@ -1,0 +1,288 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+.cabecalho{
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    color: deeppink;
+}
+
+.banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 50px;
+}
+
+.tituloBanner{
+    color: deeppink;
+    font-size: 40px;
+}
+
+.alanbanner img{
+    width: 1000px;
+}
+
+.sfbanner img{
+    width: 800px;
+}
+
+.sinopse{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 100px;
+    box-shadow: 2px 4px 15px #cecece;
+    flex-direction: column;
+}
+
+.fundotexto{
+    width: 50%;
+}
+
+.fundotexto h4{
+    color: deeppink;
+    font-size: 20px;
+}
+
+.fundotexto p{
+    font-family: "Dubai Light";
+}
+
+.rodape{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: lightblue;
+    padding: 50px;
+}
+
+.rodape p{
+    color: deeppink;
+    font-size: 20px;
+}
+
+.historia,
+.fichaTecnica{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    width: 80%;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 120px;
+    box-shadow: 2px 4px 15px #cecece;
+}
+
+.fichaTecnica h2{
+    color: deeppink;
+    font-size: 40px;
+}
+
+.fichaTecnica p{
+    font-size: 20px;
+    margin: 10px 0px;
+}
+
+.fichaTecnica ul{
+    list-style: none;
+    padding: 0px;
+}
+
+.fichaTecnica li{
+    color: deeppink;
+    margin: 5px 0px;
+}
+
+.historia h2{
+    color: deeppink;
+    font-size: 40px;
+}
+
+.historia p{
+    font-size: 20px;
+    margin: 15px 0px;
+}
+
+.galeria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 80px;
+}
+
+.tituloGaleria{
+    color: deeppink;
+    font-size: 40px;
+}
+
+.categoria1,
+.categoria2,
+.categoria3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 80%;
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 120px;
+    border-radius: 20px;
+    box-shadow: 2px 4px 15px #cecece;
+}
+
+.categoria2 img{
+    width: 350px;
+    height: 200px;
+}
+
+.categoria3 img{
+    width: 400px;
+    height: 300px;
+}
+
+.categoria1 h2,
+.categoria2 h2,
+.categoria3 h2{
+    color: deeppink;
+    font-size: 20px;
+}
+
+.imagensGaleria {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.imagensGaleria img{
+    width: 200px;
+    border-radius: 15px;
+}
+
+.eps_temps{
+    padding: 60px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.eps_temps h1{
+    color: #f82095;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.temporada1,
+.temporada2,
+.temporada3{
+    width: 80%;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    box-shadow: 2px 4px 15px #cecece;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.temporada1 h2,
+.temporada2 h2,
+.temporada3 h2{
+    color: deeppink;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+video{
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 2px 4px 10px #cecece;
+}
+
+.t1ep1, .t1ep2, .t1ep3,
+.t2ep1, .t2ep2, .t2ep3,
+.t3ep1, .t3ep2, .t3ep3{
+    width: 100%;
+    background-color: #f6f7ff;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+
+h3{
+    color: deeppink;
+    margin-bottom: 5px;
+}
+
+h4{
+    color: #444;
+    margin-bottom: 10px;
+}
+
+p{
+    font-family: "Dubai Light";
+}
+
+hr{
+    border: none;
+    height: 2px;
+    background-color: deeppink;
+    width: 80%;
+}
+
+.fundoform{
+    width: 50%;
+    padding: 100px;
+    backgrund-color: #ffffff;
+    border-radius: 20px;
+    margin-bottom: 120px;
+    margin-left: 350px;
+    box-shadow: 2px 4px 15px #cecece;
+}
+
+.tituloBannerForm{
+    color: deeppink;
+    text-align: center;
+    font-size: 40px
+}
+
+.camposform{
+    box-shadow: 2px 4px 8px #cecece;
+    border-radius: 15px;
+    border-color: deeppink;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-itens: center;
+}
